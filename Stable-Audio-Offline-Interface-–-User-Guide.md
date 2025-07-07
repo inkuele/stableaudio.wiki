@@ -115,3 +115,10 @@ A multiplier steering the model’s denoising toward your text prompt versus its
 - `encoders/` directory must include T5 tokenizer & encoder modules.  
   ```python
   from encoders import tokenizer, encoder
+
+## Best Practices
+
+- Use structured prompts: style + content + tempo.
+- Limit durations to ≤ 60 sec.
+- Start with defaults; tweak advanced settings later.
+- Use 44100 Hz for final renders; lower rates for quick previews.
