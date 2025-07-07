@@ -1,5 +1,3 @@
-# Stable Audio Offline Interface – User Guide
-
 ## Overview
 This interface provides an offline audio generation tool using Stability AI’s open-source diffusion model. Prompts and/or audio files can be used to condition the generation, with full parameter control and preview/download functionality.
 
