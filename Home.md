@@ -1,1 +1,2 @@
-Welcome to the stableaudio wiki!
+
+﻿[User Guide](Stable-Audio-Open-Interface-–-User-Guide)
