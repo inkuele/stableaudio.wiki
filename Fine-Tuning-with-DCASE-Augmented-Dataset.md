@@ -44,7 +44,7 @@ sudo apt install sox
 
 **Example run:**
 ```bash
-python scripts/build_dataset_auto.py \
+python build_dataset_auto.py \
   --raw_dir /ABS/PATH/to/original_wavs \
   --caption_csv /ABS/PATH/to/caption.csv \
   --out_root /ABS/PATH/to/output_dataset \
