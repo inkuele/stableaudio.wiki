@@ -10,7 +10,11 @@ This page documents the **dataset preparation** and **training** steps for fine-
 We are using the **Open-Source** portion of **DCASE 2024 Task 7**:
 
 - **Zenodo link:** [https://zenodo.org/records/15630417](https://zenodo.org/records/15630417)  
-- Download both **development** (`dev_*.wav`) and **evaluation** (`eval_*.wav`) sets if you want maximum coverage.
+- Download both **development** (`dev_*.wav`) and **evaluation** (`eval_*.wav`) sets:
+```bash
+wget https://zenodo.org/records/15630417/files/DCASE-TASK7-2024-Open-Source.zip
+unzip DCASE-TASK7-2024-Open-Source.zip
+```
 - Each file is:  
   - Mono  
   - 32 kHz sample rate  
@@ -33,6 +37,11 @@ The script:
 **Script location in repo:**  
 ```training_scripts/build_dataset_auto.py```
 
+**To convert audio file we need the command line software sox:**  
+```bash
+sudo apt install sox
+```
+
 **Example run:**
 ```bash
 python scripts/build_dataset_auto.py \
@@ -40,7 +49,18 @@ python scripts/build_dataset_auto.py \
   --caption_csv /ABS/PATH/to/caption.csv \
   --out_root /ABS/PATH/to/output_dataset \
   --target_minutes 120 \
-  --max_variants_per_file 8
+  --max_variants_per_file 19
+```
+in our case:
+```bash
+mkdir output_dataset
+
+python scripts/build_dataset_auto.py \
+  --raw_dir dev/audio/ \
+  --caption_csv dev/caption.csv \
+  --out_root output_dataset \
+  --target_minutes 120 \
+  --max_variants_per_file 19
 ```
 
 **Output folder structure:**
